@@ -1,0 +1,47 @@
+vssadmin 1.1 - Volume Shadow Copy Service administrative command-line tool
+(C) Copyright 2001-2013 Microsoft Corp.
+
+Contents of shadow copy set ID: {80e6839f-2f29-4656-869c-5ab36a8ee083}
+   Contained 1 shadow copies at creation time: 11/2/2026 2:12:53 PM
+      Shadow Copy ID: {033dd78c-c9f1-4d71-8abb-12a8f53ca30e}
+         Original Volume: (C:)\\?\Volume{1bdd2896-0860-4196-9b33-063c7445f656}\
+         Shadow Copy Volume: \\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy1
+         Originating Machine: DESKTOP-06L8VPN
+         Service Machine: DESKTOP-06L8VPN
+         Provider: 'Microsoft Software Shadow Copy provider 1.0'
+         Type: ClientAccessibleWriters
+         Attributes: Persistent, Client-accessible, No auto release, Differential, Auto recovered
+
+Contents of shadow copy set ID: {dbffaa1f-87e4-42f3-a921-69f48126b2f7}
+   Contained 1 shadow copies at creation time: 11/6/2026 2:45:24 PM
+      Shadow Copy ID: {9c720306-4232-4ef3-9f3a-3b23bfbb4eaf}
+         Original Volume: (C:)\\?\Volume{1bdd2896-0860-4196-9b33-063c7445f656}\
+         Shadow Copy Volume: \\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy2
+         Originating Machine: DESKTOP-06L8VPN
+         Service Machine: DESKTOP-06L8VPN
+         Provider: 'Microsoft Software Shadow Copy provider 1.0'
+         Type: ClientAccessibleWriters
+         Attributes: Persistent, Client-accessible, No auto release, Differential, Auto recovered
+
+Contents of shadow copy set ID: {656e3156-0619-4c4a-ba5a-1630308c01ac}
+   Contained 1 shadow copies at creation time: 11/13/2026 4:10:11 PM
+      Shadow Copy ID: {3361f050-9e38-4304-81df-a4929796abdd}
+         Original Volume: (C:)\\?\Volume{1bdd2896-0860-4196-9b33-063c7445f656}\
+         Shadow Copy Volume: \\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy3
+         Originating Machine: DESKTOP-06L8VPN
+         Service Machine: DESKTOP-06L8VPN
+         Provider: 'Microsoft Software Shadow Copy provider 1.0'
+         Type: ClientAccessibleWriters
+         Attributes: Persistent, Client-accessible, No auto release, Differential, Auto recovered
+
+Contents of shadow copy set ID: {13ada395-9158-4e66-85ed-f79f9be23e5c}
+   Contained 1 shadow copies at creation time: 11/18/2026 11:26:15 AM
+      Shadow Copy ID: {fef47e5a-413a-4832-a181-4c7cc1acd630}
+         Original Volume: (C:)\\?\Volume{1bdd2896-0860-4196-9b33-063c7445f656}\
+         Shadow Copy Volume: \\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy4
+         Originating Machine: DESKTOP-06L8VPN
+         Service Machine: DESKTOP-06L8VPN
+         Provider: 'Microsoft Software Shadow Copy provider 1.0'
+         Type: ClientAccessibleWriters
+         Attributes: Persistent, Client-accessible, No auto release, Differential, Auto recovered
+

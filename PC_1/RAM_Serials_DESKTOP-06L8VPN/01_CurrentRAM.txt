@@ -1,0 +1,31 @@
+﻿=== COMPUTER / BOARD / BIOS ===
+
+
+
+Manufacturer : ASUSTeK COMPUTER INC.
+Product      : PRIME B760M-R D4
+SerialNumber : 231230689711767
+Version      : Rev 1.xx
+
+
+
+
+
+
+Manufacturer      : American Megatrends Inc.
+SMBIOSBIOSVersion : 1820
+ReleaseDate       : 5/15/2025 3:00:00 AM
+SerialNumber      : System Serial Number
+
+
+
+
+=== PHYSICAL MEMORY ===
+
+
+BankLabel DeviceLocator              GB ConfiguredClockSpeed Speed Manufacturer PartNumber           SerialNumber SMBIOSMemoryType FormFactor
+--------- -------------              -- -------------------- ----- ------------ ----------           ------------ ---------------- ----------
+BANK 0    Controller0-ChannelA-DIMM0 16                 2400  2400 Kingston     KF3200C16D4/16GX     2014006F                   26          8
+
+
+
