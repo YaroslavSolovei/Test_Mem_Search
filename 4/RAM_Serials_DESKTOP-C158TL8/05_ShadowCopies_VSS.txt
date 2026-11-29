@@ -1,0 +1,47 @@
+vssadmin 1.1 - Volume Shadow Copy Service administrative command-line tool
+(C) Copyright 2001-2013 Microsoft Corp.
+
+Contents of shadow copy set ID: {a2e3e8c1-b85e-4630-b917-03030bd9adcc}
+   Contained 1 shadow copies at creation time: 18.11.2026 20:25:38
+      Shadow Copy ID: {97bd3d8e-fbb8-4af6-b368-33bb72b086a3}
+         Original Volume: (C:)\\?\Volume{063200fe-dd4d-46cb-bcf0-2a7da15288b1}\
+         Shadow Copy Volume: \\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy7
+         Originating Machine: DESKTOP-C158TL8
+         Service Machine: DESKTOP-C158TL8
+         Provider: 'Microsoft Software Shadow Copy provider 1.0'
+         Type: ClientAccessibleWriters
+         Attributes: Persistent, Client-accessible, No auto release, Differential, Auto recovered
+
+Contents of shadow copy set ID: {accb268f-58da-47d5-b16b-fc74294ffa9f}
+   Contained 1 shadow copies at creation time: 22.11.2026 14:24:44
+      Shadow Copy ID: {7f3b317e-fe7e-4b51-81c2-1d42cc04260e}
+         Original Volume: (C:)\\?\Volume{063200fe-dd4d-46cb-bcf0-2a7da15288b1}\
+         Shadow Copy Volume: \\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy8
+         Originating Machine: DESKTOP-C158TL8
+         Service Machine: DESKTOP-C158TL8
+         Provider: 'Microsoft Software Shadow Copy provider 1.0'
+         Type: ClientAccessibleWriters
+         Attributes: Persistent, Client-accessible, No auto release, Differential, Auto recovered
+
+Contents of shadow copy set ID: {5be86e88-3330-4466-81f5-ee18b950b291}
+   Contained 1 shadow copies at creation time: 25.11.2026 16:57:02
+      Shadow Copy ID: {c650899c-966d-433a-9f7e-8ed99f861ed4}
+         Original Volume: (C:)\\?\Volume{063200fe-dd4d-46cb-bcf0-2a7da15288b1}\
+         Shadow Copy Volume: \\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy9
+         Originating Machine: DESKTOP-C158TL8
+         Service Machine: DESKTOP-C158TL8
+         Provider: 'Microsoft Software Shadow Copy provider 1.0'
+         Type: ClientAccessibleWriters
+         Attributes: Persistent, Client-accessible, No auto release, Differential, Auto recovered
+
+Contents of shadow copy set ID: {1f273dbe-0245-48ec-ba11-aea613bb3600}
+   Contained 1 shadow copies at creation time: 25.11.2026 16:57:13
+      Shadow Copy ID: {0e707394-f3d2-4bcd-88a7-f7d1f3dec152}
+         Original Volume: (C:)\\?\Volume{063200fe-dd4d-46cb-bcf0-2a7da15288b1}\
+         Shadow Copy Volume: \\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy10
+         Originating Machine: DESKTOP-C158TL8
+         Service Machine: DESKTOP-C158TL8
+         Provider: 'Microsoft Software Shadow Copy provider 1.0'
+         Type: ClientAccessibleWriters
+         Attributes: Persistent, Client-accessible, No auto release, Differential, Auto recovered
+
