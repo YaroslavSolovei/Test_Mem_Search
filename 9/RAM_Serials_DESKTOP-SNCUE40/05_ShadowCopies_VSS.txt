@@ -1,0 +1,25 @@
+vssadmin 1.1 - Volume Shadow Copy Service administrative command-line tool
+(C) Copyright 2001-2013 Microsoft Corp.
+
+Contents of shadow copy set ID: {a5326ba1-bddb-41d8-a302-54681de299d9}
+   Contained 1 shadow copies at creation time: 23.11.2026 15:42:02
+      Shadow Copy ID: {71da1b67-dd9e-4a8f-adb4-7ba3535394f7}
+         Original Volume: (C:)\\?\Volume{236bc7b6-1980-4ae3-b409-dfa7f90d9d27}\
+         Shadow Copy Volume: \\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy8
+         Originating Machine: DESKTOP-SNCUE40
+         Service Machine: DESKTOP-SNCUE40
+         Provider: 'Microsoft Software Shadow Copy provider 1.0'
+         Type: ClientAccessibleWriters
+         Attributes: Persistent, Client-accessible, No auto release, Differential, Auto recovered
+
+Contents of shadow copy set ID: {ed08eb53-cfcf-4713-8f72-c516341382ea}
+   Contained 1 shadow copies at creation time: 26.11.2026 23:00:38
+      Shadow Copy ID: {61d8b5da-423d-431b-8398-dab4b65b2b0a}
+         Original Volume: (C:)\\?\Volume{236bc7b6-1980-4ae3-b409-dfa7f90d9d27}\
+         Shadow Copy Volume: \\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy9
+         Originating Machine: DESKTOP-SNCUE40
+         Service Machine: DESKTOP-SNCUE40
+         Provider: 'Microsoft Software Shadow Copy provider 1.0'
+         Type: ClientAccessibleWriters
+         Attributes: Persistent, Client-accessible, No auto release, Differential, Auto recovered
+
